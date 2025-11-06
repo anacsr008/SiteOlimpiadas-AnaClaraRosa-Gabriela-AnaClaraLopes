@@ -1,0 +1,300 @@
+:root {
+  
+    --color-primary-dark: #020811; 
+    --color-text-dark: #333;
+    --color-text-light: #666; 
+    --color-bg-white: #fff; 
+    --color-bg-light: #f7f7f7; 
+    --color-border-light: #ddd; 
+    --color-accent-blue: #007bff; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--color-bg-white);
+    color: var(--color-text-dark);
+}
+
+.main-content, .header-content, .footer-content, .next-games-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* CABEÇALHO E NAVEGAÇÃO */
+
+
+.main-header {
+    background-color: var(--color-primary-dark);
+    padding: 10px 8px;
+}
+
+.header-content {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.logo {
+    position: absolute;
+    top: 0px;
+    left: -130px;
+    width: 40px;
+    height: auto;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 20px;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #6e6d6b;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    transform: scale(1.05);
+}
+
+.active-link {
+    border-bottom: 2px solid #fff;
+    margin-left: -20px; 
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+}
+.user-area .lang-selector {
+    margin-right: 8px; 
+}
+
+.user-area span:hover,
+.user-area i:hover {
+    color: #a6a6a9;
+    cursor: pointer;
+}
+
+
+.main-content-area-medals {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #000;
+}
+
+
+.medals-banner-section {
+    background: url("imgQ.png") no-repeat center center; 
+    background-size: cover;
+    height: 60px;
+    margin-bottom: 55px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+
+
+.medals-table-section {
+    overflow-x: auto;
+}
+
+
+.medals-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+
+
+.medals-table thead {
+    background-color: var(--color-white);
+    z-index: 10;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 1px 0 0 #ddd;
+}
+
+
+.medals-table th {
+    font-weight: 400;
+    color: var(--color-medium-gray);
+    padding: 10px 0;
+    text-align: right;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+
+.medals-table td {
+    padding: 12px 0;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+    font-weight: 500;
+}
+
+
+
+.medals-table .pos-col,
+.medals-table td:first-child {
+    text-align: left;
+    width: 10%;
+    font-weight: 700;
+    color: var(--color-medium-gray);
+}
+
+
+.medals-table .country-col,
+.medals-table .country-col-data {
+    text-align: left;
+    font-weight: 700;
+    width: 25%;
+}
+
+
+.medal-col {
+    width: 10%;
+}
+
+
+.medals-table th:last-child {
+     width: 5%;
+}
+
+
+.flag-icon {
+    width: 25px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    border: none;
+}
+
+
+.medals-table .total-col-data {
+    font-weight: 900;
+    color: #000;
+}
+
+
+.medals-table .highlight-row td {
+    font-weight: 700;
+    color: red;
+}
+
+
+.medals-table .highlight-row td:first-child {
+    color: var(red); 
+}
+
+
+
+.medals-table .highlight-cell {
+    background-color: var(--color-highlight-bg);
+    border: 1px solid var(--color-tag-purple);
+    border-radius: 3px;
+    padding: 10px 5px;
+    position: relative;
+    display: inline-block;
+    min-width: 30px; 
+    line-height: 1; 
+}
+
+
+.games-link-container {
+    text-align: right;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+.games-link {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+/* RODAPÉ  */
+
+ 
+.main-footer {
+    background-color: #000; 
+    color: #fff;
+    padding: 4px 0;
+    text-align: center;
+}
+
+.footer-content {
+   
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding-top: 20px; 
+}
+
+
+.footer-logo {
+    margin-bottom: 25px;
+}
+.olimpic-rings {
+    width: 100px; 
+    height: auto;
+
+}
+
+
+.footer-links {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%; 
+    max-width: 700px; 
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+
+.footer-link-item {
+    text-decoration: none;
+    
+    color: #fff;
+    font-size: 0.9em;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.footer-link-item:hover {
+    color: #0c0c0c;
+}
+
+.copyright-text {
+    text-align: center;
+    margin-right:30px;
+    line-height: 2.0;
+    font-size: 0.9em;
+}

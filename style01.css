@@ -1,0 +1,569 @@
+:root {
+  
+    --color-primary-dark: #020811; 
+    --color-text-dark: #333;
+    --color-text-light: #666; 
+    --color-bg-white: #fff; 
+    --color-bg-light: #f7f7f7; 
+    --color-border-light: #ddd; 
+    --color-accent-blue: #007bff; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--color-bg-white);
+    color: var(--color-text-dark);
+}
+
+.main-content, .header-content, .footer-content, .next-games-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* CABEÇALHO E NAVEGAÇÃO */
+
+
+.main-header {
+    background-color: var(--color-primary-dark);
+    padding: 10px 8px;
+}
+
+.header-content {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.logo {
+    position: absolute;
+    top: 0px;
+    left: -130px;
+    width: 40px;
+    height: auto;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 20px;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #6e6d6b;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    transform: scale(1.05);
+}
+
+.active-link {
+    border-bottom: 2px solid #fff;
+    margin-left: -20px; 
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+}
+.user-area .lang-selector {
+    margin-right: 8px; 
+}
+
+.user-area span:hover,
+.user-area i:hover {
+    color: #a6a6a9;
+    cursor: pointer;
+}
+
+/* BANNER PRINCIPAL */
+
+
+.banner-principal {
+    position: relative;
+    background: none;
+    color: #fff;
+    padding: 70px 10px;
+    margin: 20px;
+    min-height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+
+.banner-principal::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url('https://www.cob.org.br/_next/image?url=https%3A%2F%2Fadmin.cob.org.br%2Fuploads%2F2024_07_30_Jogos_Olimpicos_Paris_2024_Ginastica_Artistica_Feminina_Foto_Miriam_Jeske_COB_265b412f98.webp&w=1920&q=75');
+    background-size: cover;
+    background-position: center 15%;
+    filter: blur(8px);
+    transform: scale(1.05);
+    z-index: 1;
+}
+
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    padding: 20px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+.banner-text h2 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+.social-connect {
+    display: flex;
+    justify-content: space-between;
+    align-items: right;
+}
+
+.social-connect span {
+    margin-left: auto;
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: right;
+}
+
+
+/* 1. SEÇÃO HISTÓRIAS PRINCIPAIS  */
+
+
+.stories-section { padding: 40px 0; }
+
+.stories-section h3 { 
+    font-size: 1.5em; 
+    font-weight: 500;
+    color: var(--color-text-light); 
+    margin: 0 auto 25px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.story-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: none; 
+    background-color: transparent; 
+    display: block; 
+    text-decoration: none; 
+    color: inherit; 
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+.story-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); 
+    transform: translateY(-2px); 
+}
+
+.story-image-placeholder {
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+.img-patinadores { background-image: url('https://img.olympics.com/images/image/private/t_s_16_9_g_auto/t_s_w1460/f_auto/primary/zu61r1s5advpjoqj5h4s'); }
+.img-flavia { background-image: url('https://img.olympics.com/images/image/private/t_s_pog_staticContent_hero_lg_2x/f_auto/v1760554404/primary/hyz3fxmbtbmqakxecrcu'); }
+.img-ana { background-image: url('https://img.olympics.com/images/image/private/t_16-9_760/f_auto/primary/vbiildmv8oyrbg21j2gi'); }
+
+
+
+
+.large-card {
+    position: relative;
+    background-color: white; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    height: 100%;
+}
+
+.large-card .story-image-placeholder {
+    height: 100%; 
+    border-radius: 8px; 
+}
+
+.large-card .story-details {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+    padding: 15px 20px 20px; 
+}
+
+.large-card .story-details p {
+    color: white;
+    font-size: 1.4rem; 
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+
+
+
+.small-card {
+    background-color: white; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    height: auto;
+}
+
+.small-card .story-image-placeholder {
+    height: 180px;
+    border-radius: 8px 8px 0 0; 
+}
+
+.story-details-small {
+    padding: 15px;
+}
+.story-details-small h4 { 
+    text-transform: uppercase; 
+    font-size: 0.8em; 
+    color: #888;
+    margin: 0 0 5px 0;
+}
+.story-details-small p {
+    font-size: 1em; 
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.read-time {
+    display: inline-flex;
+    align-items: center; 
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 5px 8px;
+    font-size: 0.75em;
+    font-weight: 500;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    border-radius: 4px;
+}
+
+.read-time i {
+    margin-right: 5px; 
+}
+
+
+/* SEÇÃO PRÓXIMOS JOGOS */
+
+
+.next-games-section { 
+    padding: 60px 20px 60px 20px;
+}
+
+.next-games-section h3 { 
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 25px;
+}
+
+.games-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1.5fr; 
+    gap: 40px;
+    align-items: start; 
+}
+
+.next-games-list {
+    width: 100%; 
+}
+
+
+.game-item {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    text-decoration: none; 
+    color: white; 
+}
+
+.game-info {
+    flex-grow: 1; 
+    margin-left: 20px; 
+}
+.game-item span { 
+    font-weight: 900;
+    font-size: 1.2em;
+    display: block;
+    margin-bottom: 3px;
+    letter-spacing: 1px;
+}
+.game-item p { 
+    font-size: 0.9em; 
+    color: white;
+    margin: 0; 
+    font-weight: 500;
+}
+
+
+.link-icon {
+    font-size: 1.5em; 
+    padding: 5px;
+    color: rgba(255, 255, 255, 0.7);
+    transition: color 0.3s;
+}
+
+.game-item:hover .link-icon {
+    color: white;
+}
+
+
+.game-logo {
+    width: 55px;
+    height: 55px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.milao-2026 { background-color: #799DCF; }
+.logo-milao { 
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPrah176QrqLyeVExTNXIS8RXWqXx5ljVDsQ&s'); 
+    background-color: white; 
+}
+
+.LA-2028 { background-color: #000000; }
+.logo-LA { 
+    background-image: url('https://img.olympics.com/images/image/private//f_auto/f_auto/primary/b6piexrgurjd8vjub6ug'); 
+    background-color: white; 
+}
+
+.athlete-highlight {
+    width: 100%; 
+    display: flex; 
+    justify-content: center; 
+    background-color: transparent; 
+}
+
+/* Carrossel */
+
+ 
+.slider-wrapper {
+    position: relative;
+    width: 100%; 
+    max-width: 500px; 
+}
+
+.card-slider-container input[type="radio"] {
+    display: none;
+}
+
+.card-slider-container {
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden; 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+.card-slider-inner {
+    height: 100%;
+    width: 300%; 
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+
+.card-link {
+    width: 33.333%; 
+    flex-shrink: 0;
+    text-decoration: none;
+    display: block; 
+    height: 100%;
+    color: inherit;
+}
+
+
+#slide-1:checked ~ .card-slider-inner { transform: translateX(0); }
+#slide-2:checked ~ .card-slider-inner { transform: translateX(-33.333%); }
+#slide-3:checked ~ .card-slider-inner { transform: translateX(-66.666%); }
+
+
+.card-slide {
+  
+    flex-shrink: 0;
+    height: 100%;
+    width: 100%; 
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+#img-1 { background-image: url('https://i.pinimg.com/1200x/7e/44/ad/7e44ade51d89bc569f918e52d2af6267.jpg'); }
+#img-2 { background-image: url('https://blog.meninashoes.com.br/wp-content/uploads/2024/03/rayssa-leal-conquista-medatalhe-de-ouro-nos-jogos-pan-americanos.jpg'); }
+#img-3 { background-image: url('https://img.olympics.com/images/image/private/t_s_16_9_g_auto/t_s_w1460/f_auto/primary/ckfbhcgmmpqmx9pxdkfl'); }
+
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 50%);
+    display: flex;
+    align-items: flex-end; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card-titulo {
+    color: white;
+    font-size: 1.8em;
+    font-weight: 700;
+    margin: 0;
+}
+
+.card-controles {
+    position: absolute;
+    bottom: -30px; 
+    right: 0;
+    display: flex;
+    gap: 10px; 
+}
+
+.btn-navegacao {
+    cursor: pointer;
+    font-size: 1.5em; 
+    color: var(--color-text-dark);
+    transition: color 0.3s;
+}
+
+.btn-navegacao:hover {
+    color: var(--color-accent-blue); 
+}
+
+
+.pagination-dots {
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #aaa;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#slide-1:checked ~ .card-slider-inner ~ .pagination-dots label[for="slide-1"],
+#slide-2:checked ~ .card-slider-inner ~ .pagination-dots label[for="slide-2"],
+#slide-3:checked ~ .card-slider-inner ~ .pagination-dots label[for="slide-3"] {
+    background-color: var(--color-accent-blue);
+}
+ 
+
+/* RODAPÉ  */
+
+ 
+.main-footer {
+    background-color: #000; 
+    color: #fff;
+    padding: 4px 0;
+    text-align: center;
+}
+
+.footer-content {
+   
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding-top: 20px; 
+}
+
+
+.footer-logo {
+    margin-bottom: 25px;
+}
+.olimpic-rings {
+    width: 100px; 
+    height: auto;
+
+}
+
+
+.footer-links {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%; 
+    max-width: 700px; 
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+
+.footer-link-item {
+    text-decoration: none;
+    
+    color: #fff;
+    font-size: 0.9em;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.footer-link-item:hover {
+    color: #0c0c0c;
+}
+
+.copyright-text {
+    text-align: center;
+    margin-right:30px;
+    line-height: 2.0;
+    font-size: 0.9em;
+}
+
